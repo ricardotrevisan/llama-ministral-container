@@ -1,0 +1,21 @@
+version: "3.9"
+
+services:
+  ministral:
+    image: ministral
+    container_name: ministral-server
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+    volumes:
+      - ./model:/models
+    ports:
+      - "8080:8080"
+    command:
+      [
+        "llama-server",
+        "--model", "/models/Ministral-3-8B-Reasoning-2512-Q5_K_M.gguf",
+        "--host", "0.0.0.0",
+        "--port", "8080",
+        "--ctx-size", "4096"
+      ]
