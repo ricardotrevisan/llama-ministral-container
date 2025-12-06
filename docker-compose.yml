@@ -14,8 +14,11 @@ services:
     command:
       [
         "llama-server",
-        "--model", "/models/Ministral-3-8B-Reasoning-2512-Q5_K_M.gguf",
+        "--model", "/models/mistralai.Ministral-3-8B-Instruct-2512.Q5_K_M.gguf",
+        "--mmproj", "/models/mmproj-mistralai.Ministral-3-8B-Instruct-2512.f16.gguf",
+        "--n-gpu-layers", "-1",
+        "--ctx-size", "8192",
         "--host", "0.0.0.0",
-        "--port", "8080",
-        "--ctx-size", "4096"
+        "--port", "8080"
       ]
+

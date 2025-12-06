@@ -130,7 +130,8 @@ services:
     command:
       [
         "llama-server",
-        "--model", "/models/Ministral-3-8B-Reasoning-2512-Q5_K_M.gguf",
+        "--model", "/models/DevQuasar_mistralai.Ministral-3-8B-Reasoning-2512-GGUF_mistralai.Ministral-3-8B-Reasoning-2512.Q2_K",
+        "--mmproj", "/models/DevQuasar_mistralai.Ministral-3-8B-Reasoning-2512-GGUF_mmproj-mistralai.Ministral-3-8B-Reasoning-2512.f16",
         "--host", "0.0.0.0",
         "--port", "8080",
         "--ctx-size", "4096"
